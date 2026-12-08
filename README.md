@@ -5,45 +5,36 @@
 </h1>
 
 <p> 
-I'm a <b>Computer Science and Applied Mathematics</b> student passionate about applying <b>Artificial Intelligence</b> to develop smart, efficient, and scalable technologies. My work and studies explore the intersection of <b>Software Engineering</b>, <b>AI</b>, <b>Data Driven Systems</b> and <b>Cloud Infrastructure</b> with a focus on leveraging intelligent algorithms to optimize performance, automate processes and solve real-world problems.
+I'm a <b>Computer Science and Applied Mathematics</b> student passionate about advanced algorithms & applying <b>Artificial Intelligence</b> to develop smart, efficient, and scalable solutions. My work and studies explore the intersection of <b>Software Engineering</b>, <b>AI</b>, <b>Data Driven Systems</b> and <b>Mathematics</b> with a focus on leveraging intelligent algorithms to optimize performance, automate processes and solve real-world problems.
 </p>
 
 <h2>💡 Technical Projects:</h2>
 
 <ul>
   <li>
+    <a href="https://github.com/Giddywiddit/matchbook"><b>📈 matchbook: Limit Order Book Matching Engine (C++20)</b></a><br/>
+    <em>Low-latency matching engine: p99 83 ns and 28M ops/s single-threaded with a zero-allocation hot path (price ladder, object pool, open-addressing id map). Differential and property tested with deterministic replay, validated against 268.7M real NASDAQ messages with exact execution reconciliation, and fault-injection tested: under dropped, reordered and duplicated messages, feed gaps and clock skew, the book stays correct.</em>
+  </li>
+  <br/>
+  <li>
+    <a href="https://github.com/Giddywiddit/pqc-scan"><b>🛡️ pqc-scan: Post-Quantum Cryptography Scanner (TypeScript)</b></a><br/>
+    <em>Published on npm (<code>npx pqc-scan .</code>). Finds the cryptography in Python, JavaScript, TypeScript, C, C++, Rust and Go code and flags what a quantum computer could break (RSA, DSA, elliptic curves, Diffie-Hellman), so teams can plan their migration ahead of NIST's post-quantum deadlines. Beyond code, it checks which key exchange live TLS servers actually negotiate (hybrid ML-KEM or classical) and reads nginx, Apache, HAProxy and OpenSSL configs. Labels test and vendored code; outputs SARIF and a CycloneDX CBOM.</em>
+  </li>
+  <br/>
+  <li>
     <a href="https://github.com/Giddywiddit/Payment-Retry-System"><b>💳 Event-Driven Payment Retry System (Python + FastAPI)</b></a><br/>
-    <em>Backend service that processes payment events and automatically retries failed transactions using stepped delays (10 min → 1 hr → 24 hr). Implements idempotent request handling, async Celery workers, dead-letter queuing, and a full RESTful API. Stack: FastAPI, PostgreSQL, Redis, Celery and Docker.</em>
+    <em>Backend service that processes payments and retries failed ones after 10 min, 1 hr and 24 hr before dead-lettering them. Idempotency enforced by the database, so concurrent duplicate requests create one payment; workers claim a payment atomically so a redelivered task cannot charge twice. Pluggable gateway interface. Stack: FastAPI, PostgreSQL, Redis, Celery and Docker.</em>
+  </li>
+  <br/>
+  <li>
+    <a href="https://github.com/Giddywiddit/maynooth-calendar"><b>📅 Maynooth Timetable Calendar (JavaScript + Cloudflare Workers)</b></a><br/>
+    <em>Turns the Maynooth University timetable into a live calendar subscription for Google, Apple or Outlook: pick your course, untick the modules you don't take and subscribe. A daily GitHub Actions job pulls every module's classes from the public timetable API, and a Cloudflare Worker builds a personalised iCalendar feed on request. Live at <a href="https://maynooth-calendar.gidz.workers.dev">maynooth-calendar.gidz.workers.dev</a>.</em>
   </li>
   <br/>
   <li>
     <a href="https://github.com/Giddywiddit/SignalClassifierFFTML"><b>🎧 Signal Classifier using FFT & Machine Learning (Python)</b></a><br/>
-    <em>Combines Digital Signal Processing and AI to classify signals using FFT-based frequency analysis and machine learning models (SVM/Random Forest). Includes visualization of spectra and model results.</em>
+    <em>Classifies noisy tones by frequency: FFT peak features and a random forest, served by a Flask API in Docker. Any number of classes, set on the command line.</em>
   </li>
-  <br/>
-  <li>
-    <a href="https://github.com/Giddywiddit/ElGamal-Java"><b>🔐 ElGamal Encryption (Java)</b></a><br/>
-    <em>Implements public key encryption and decryption using modular exponentiation, random session keys and Fermat’s Little Theorem for modular inverse calculation.</em>
-  </li>
-  <br/>
-  <li>
-    <a href="https://github.com/Giddywiddit/LinkedListCycleDetection"><b>🔁 Linked List Cycle Detection (Java)</b></a><br/>
-    <em>Applies Floyd’s Tortoise and Hare algorithm to detect and locate cycles in linked lists efficiently demonstrating mastery of pointer manipulation and algorithmic logic.</em>
-  </li>
-  <br/>
-  <li>
-    <a href="https://github.com/Giddywiddit/TimeFrequencyDomainAnalysis"><b>📊 Time and Frequency Domain Analysis (MATLAB/Octave)</b></a><br/>
-    <em>Performs time domain signal synthesis and FFT-based frequency domain visualization to demonstrate spectral relationships and harmonic behavior of multi-tone signals.</em>
-  </li>
-  <br/>
-  <li>
-    <a href="https://github.com/Giddywiddit/DirectionStackNavigator"><b>🧭 Direction Stack Navigator (Java)</b></a><br/>
-    <em>Custom stack data structure that records travel directions, checks for palindrome navigation patterns and generates reverse routes to simulate returning to a starting point.</em>
-  </li>
-</ul>
-
-<ul>
-  
 </ul>
 
 <h2>🤳🏾 Connect with me:</h2>
@@ -53,4 +44,3 @@ I'm a <b>Computer Science and Applied Mathematics</b> student passionate about a
 
 [linkedin]: https://www.linkedin.com/in/gideon-odutayo-4486912b2/
 [gmail]: mailto:gideonodutayo08@gmail.com
-
