@@ -18,7 +18,7 @@ I'm a <b>Computer Science and Applied Mathematics</b> student passionate about a
   <br/>
   <li>
     <a href="https://github.com/Giddywiddit/pqc-scan"><b>🛡️ pqc-scan: Post-Quantum Cryptography Scanner (TypeScript)</b></a><br/>
-    <em>Published on npm (<code>npx pqc-scan .</code>). Finds the cryptography in Python, JavaScript, TypeScript, C, C++, Rust and Go code and flags what a quantum computer could break (RSA, DSA, elliptic curves, Diffie-Hellman), so teams can plan their migration ahead of NIST's post-quantum deadlines. Beyond code, it checks which key exchange live TLS servers actually negotiate (hybrid ML-KEM or classical) and reads nginx, Apache, HAProxy and OpenSSL configs. Labels test and vendored code; outputs SARIF and a CycloneDX CBOM.</em>
+    <em>Published on npm (<code>npx pqc-scan .</code>). Finds the cryptography in Python, JavaScript, TypeScript, C, C++, Rust and Go code and flags what a quantum computer could break (RSA, DSA, elliptic curves, Diffie-Hellman), so teams can plan their migration ahead of NIST's post-quantum deadlines. Beyond code, it inventories the crypto libraries in npm, PyPI, Go and Cargo lockfiles, reads TLS and SSH settings (nginx, Apache, HAProxy, Envoy, Traefik, Caddy, OpenSSH), checks which key exchange live servers actually negotiate (hybrid ML-KEM or classical, including SMTP, IMAP and Postgres via STARTTLS), and counts what real clients used from access logs. Separates test, vendored and dependency findings; outputs SARIF and a CycloneDX CBOM.</em>
   </li>
   <br/>
   <li>
